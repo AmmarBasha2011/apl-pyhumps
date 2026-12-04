@@ -1,0 +1,20 @@
+{
+  "name": "pyhumps",
+  "package": "pyhumps",
+  "version": "1.0.0",
+  "title": "مكتبة pyhumps — مكتبة humps للغة APL للغة APL",
+  "description": "مكتبة humps للغة APL. كلمات عربية للغة APL تلف حزمة humps.",
+  "entry": "pyhumps_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyhumps"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyhumps"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyhumps"
+}
